@@ -1,31 +1,40 @@
-# UAS – Simple LMS Backend
+##Simple LMS Backend (Django Ninja + JWT + Redis)
 
-## Tugas
-Lengkapi backend LMS dengan fitur:
-1. Authentication JWT
-2. Role-based Authorization
-3. CRUD Course
-4. Redis Cache
-5. Redis Session
+Backend sistem Learning Management System (LMS) sederhana menggunakan Django, Django Ninja, JWT Authentication, RBAC, Redis Cache, dan Rate Limiting.
+Project ini dijalankan menggunakan Docker Compose.
 
-## Ketentuan
-- Gunakan Django + Django Ninja
-- Gunakan Redis
-- Dokumentasikan endpoint
+**Nama : Ariel Ramadhan Diva Aretha Putra Retnawan**
+**NIM  : A11.2022.14297**
 
-## Deadline
-Sesuai jadwal UAS
+##Teknologi yang Digunakan
+* Python 3.11
+* Django
+* Django Ninja
+* PostgreSQL
+* Redis
+* JWT Authentication
+* Docker & Docker Compose
 
-## Yang DIUJI Saat Penilaian
-Login menghasilkan JWT
-JWT expired
-RBAC berfungsi
-Redis cache terpakai
-Session tersimpan di Redis
+##Pastikan software berikut sudah terinstall:
+* Docker
+* Docker Compose
+* Git
+cek versi dengan :
+docker --version
+docker compose version
+git --version
 
-## Cara Mulai
-1. Fork repository ini
-2. Clone ke lokal
-3. Buat virtual environment
-4. Install dependencies
-5. Lengkapi fitur sesuai instruksi UAS
+##Cara Menjalankan
+buka terminal :
+docker compose up --build
+
+##Buka Tampilan Web
+http://localhost:8000/api/docs#/
+
+##Menjalankan Gaji Migrasi Database
+buka terminal baru :
+docker compose exec web python manage.py migrate
+
+##Buat SuperUser
+docker compose exec web python manage.py createsuperuser
+
